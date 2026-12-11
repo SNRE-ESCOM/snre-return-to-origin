@@ -1,0 +1,16 @@
+train: train/images
+val: valid/images
+test: test/images
+nc: 4
+names:
+- Bote
+- Cono
+- Nerf
+- Termo
+roboflow:
+  workspace: yashiro-rm
+  project: srne-detector-ceg4c
+  version: 5
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/yashiro-rm/srne-detector-ceg4c/dataset/5
+path: /content/SRNE-Detector-5

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+src/ia/best
+venv/
+env/
+.env
+
+.vscode/
+.idea/
+
+*.log
+
+# Registros de cada misión (CSV y logs del detector)
+registros/
